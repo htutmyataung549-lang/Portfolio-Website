@@ -22,20 +22,20 @@ interface Note {
 }
 
 const BLOG_NOTES: Note[] = [
-  {
-    title: "100 Days of KodeKloud DevOps: Containers & Kubernetes",
-    category: "DevOps",
-    date: "2026",
-    readTime: "5 min read",
-    description:
-      "My hands-on journey and daily learning notes covering containerization with Docker, pod orchestration, and infrastructure deployment.",
-    content: [
-      "Deep dive into Docker images, layers, and multi-stage builds for minimal container sizes.",
-      "Configuring Kubernetes Pods, Deployments, and Cluster Services.",
-      "Setting up persistent volumes, ingress routing, and config maps for production apps.",
-    ],
-    tags: ["Docker", "Kubernetes", "DevOps"],
-  },
+  // {
+  //   title: "100 Days of KodeKloud DevOps: Containers & Kubernetes",
+  //   category: "DevOps",
+  //   date: "2026",
+  //   readTime: "5 min read",
+  //   description:
+  //     "My hands-on journey and daily learning notes covering containerization with Docker, pod orchestration, and infrastructure deployment.",
+  //   content: [
+  //     "Deep dive into Docker images, layers, and multi-stage builds for minimal container sizes.",
+  //     "Configuring Kubernetes Pods, Deployments, and Cluster Services.",
+  //     "Setting up persistent volumes, ingress routing, and config maps for production apps.",
+  //   ],
+  //   tags: ["Docker", "Kubernetes", "DevOps"],
+  // },
   {
     title: "Mastering Harvard CS50: From C to Data Structures",
     category: "Computer Science",

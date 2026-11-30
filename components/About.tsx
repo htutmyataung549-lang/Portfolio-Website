@@ -107,7 +107,7 @@ export default function About() {
             </motion.div>
 
             {/* Pillar 3: Cloud & DevOps */}
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -130,7 +130,7 @@ export default function About() {
                   and robust cloud scaling solutions.
                 </p>
               </div>
-            </motion.div>
+            </motion.div> */}
           </div>
         </div>
       </div>

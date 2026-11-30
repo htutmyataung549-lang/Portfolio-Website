@@ -19,11 +19,11 @@ export default function Home() {
         <About />
         <Services />
         <Skills />
-        <Experience/>
+        {/* <Experience/> */}
         <Projects />
         <Certificates />
         <TechBlog/>
-        <GitHubStats />
+        {/* <GitHubStats /> */}
         <Contact />
       </main>
       <footer className="w-full bg-background border-t border-foreground/10 py-6 text-center transition-colors duration-300">
