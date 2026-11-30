@@ -11,6 +11,13 @@ const PROJECT_DATA = [
   //   link: "https://manage-tasks-uda4.vercel.app"
   // },
   {
+    title: "Classic Puzzle Hub",
+    description:
+      "An interactive puzzle-solving web application built with Python and Flask featuring session-based player login, difficulty filtering, pagination, score and solved tracking, answer verification, and custom 404 handling.",
+    tags: ["Python", "Flask", "Jinja2", "HTML5", "CSS3"],
+    link: "https://flask-puzzle-app.vercel.app",
+  },
+  {
     title: "Bookings Management System",
     description:
       "A decoupled, full-stack scheduling and booking application featuring an enterprise Java backend microservice integrated with a high-performance Next.js client.",
